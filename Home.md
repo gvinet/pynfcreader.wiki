@@ -1,15 +1,23 @@
 # pyNFCReader
 
-A little python client to use as a low level contactless smart card reader the Hydra NFC, developped by Benjamin Vernoux (https://github.com/bvernoux/hydranfc). 
+A little python client to use as a low level contactless smart card reader the Hydra NFC v1 & v2, developed by Benjamin Vernoux:
+* https://github.com/bvernoux/hydranfc
+* https://github.com/hydrabus/hydrafw_hydranfc_shield_v2 
 
-The communication with the Hydra NFC is based on the tutorial : https://github.com/bvernoux/hydrafw/wiki/HydraFW-HydraNFC-TRF7970A-Tutorial
+The communication uses the BBIO reader mode.
 
 ## Status
 
-  - It must be used with the firmware 11.02.2015 - [HydraFW v0.5 Beta]. 
-  - It works with ISO 14443 A smart card.
+  - It works with :
+  
+     - ISO 14443 A  & ISO 15693 card.
+     - ISO 14443 B only for hydra NFC v2
+     
   - The PCD frame size is currently limited to 16 bytes.
-  - The anti collision is not entirely implemented, so only one card must be set in the field.
+
+## Help
+
+* [ISO 14443 B](./iso14443/iso_14443_b.md)
 
 ## Example
 
